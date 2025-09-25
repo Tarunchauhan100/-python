@@ -10,7 +10,7 @@ This repository contains two Python scripts as part of the assignment: **Task 1*
 
 ### Functionality:
 - यह प्रोग्राम user से दो numbers input लेता है।  
-- फिर उन numbers पर basic arithmetic operations करता है:  
+- फिर उन numbers पर basic arithmetic operations करता है:   
   - Addition  
   - Subtraction  
   - Multiplication  
